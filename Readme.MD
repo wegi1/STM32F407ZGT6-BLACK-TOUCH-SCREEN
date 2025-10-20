@@ -11,6 +11,6 @@
 ![Screenshot](/PICTURES/3.jpg)
 ![Screenshot](/PICTURES/4.jpg)
 ![Screenshot](/PICTURES/5.jpg)
-![Screenshot](/PICTURES/6.jpg)
-![Screenshot](/PICTURES/7.jpg)
+![Screenshot](/PICTURES/6.GIF)
+![Screenshot](/PICTURES/7.gif)
 
